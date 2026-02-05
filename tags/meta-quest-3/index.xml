@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Meta Quest 3 on Qingyi Zhang Profile</title>
+    <link>https://hugo-profile.netlify.app/tags/meta-quest-3/</link>
+    <description>Recent content in Meta Quest 3 on Qingyi Zhang Profile</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 20 Jan 2026 23:29:21 +0530</lastBuildDate>
+    <atom:link href="https://hugo-profile.netlify.app/tags/meta-quest-3/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VR Training Project</title>
+      <link>https://hugo-profile.netlify.app/projects/vr_training/</link>
+      <pubDate>Tue, 20 Jan 2026 23:29:21 +0530</pubDate>
+      <guid>https://hugo-profile.netlify.app/projects/vr_training/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;This project aimed to develop a virtual reality training system for onboarding new employees at the power grid company. The application provides an immersive experience for learning substation equipment identification and practicing standard tool operations. I was tasked with developing the interactive application and creating 3D models for key objects within the virtual environment.&lt;/p&gt;&#xA;&lt;p&gt;The technical implementation utilized the Meta Quest 3 headset. The application was built with Unity 2022.3.62, integrating the Meta XR SDK (v66) to handle core VR interactions and rendering.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

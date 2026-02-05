@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
+<link rel="icon" href=/chess1061Icon.png type="image/gif">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+>
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      media="print" onload="this.media='all'" />
+<noscript>
+  <link
+          href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+          rel="stylesheet">
+</noscript>
+
+
+<link rel="stylesheet" href="/css/font.css" media="all">
+
+
+
+<meta property="og:url" content="https://hugo-profile.netlify.app/projects/game/">
+  <meta property="og:site_name" content="Qingyi Zhang Profile">
+  <meta property="og:title" content="Independent Game Project">
+  <meta property="og:description" content="Independent Game Project">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="projects">
+    <meta property="article:published_time" content="2026-01-10T23:29:21+05:30">
+    <meta property="article:modified_time" content="2026-01-10T23:29:21+05:30">
+    <meta property="article:tag" content="Unity3D">
+    <meta property="article:tag" content="Turnbased">
+    <meta property="article:tag" content="Top-Down">
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Independent Game Project">
+  <meta name="twitter:description" content="Independent Game Project">
+
+
+<link rel="stylesheet" href="/bootstrap-5/css/bootstrap.min.css" media="all"><link rel="stylesheet" href="/css/header.css" media="all">
+<link rel="stylesheet" href="/css/footer.css" media="all">
+
+
+<link rel="stylesheet" href="/css/theme.css" media="all">
+
+<style>
+    :root {
+        --text-color: #343a40;
+        --text-secondary-color: #6c757d;
+        --text-link-color: #007bff;
+        --background-color: #eaedf0;
+        --secondary-background-color: #64ffda1a;
+        --primary-color: #007bff;
+        --secondary-color: #f8f9fa;
+
+         
+        --text-color-dark: #e4e6eb;
+        --text-secondary-color-dark: #b0b3b8;
+        --text-link-color-dark: #ffffff;
+        --background-color-dark: #18191a;
+        --secondary-background-color-dark: #212529;
+        --primary-color-dark: #ffffff;
+        --secondary-color-dark: #212529;
+    }
+    body {
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    html {
+        background-color: var(--background-color) !important;
+    }
+
+    body::-webkit-scrollbar {
+        height: 0px;
+        width: 8px;
+        background-color: var(--background-color);
+    }
+
+    ::-webkit-scrollbar-track {
+        border-radius: 1rem;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        border-radius: 1rem;
+        background: #b0b0b0;
+        outline: 1px solid var(--background-color);
+    }
+
+    #search-content::-webkit-scrollbar {
+        width: .5em;
+        height: .1em;
+        background-color: var(--background-color);
+    }
+</style>
+
+
+
+<meta name="description" content="Independent Game Project ">
+<link rel="stylesheet" href="/css/single.css">
+
+
+<script defer src="/fontawesome-6/all-6.4.2.js"></script>
+
+
+  
+  
+
+  <title>
+Independent Game Project | Qingyi Zhang Profile
+
+  </title>
+</head>
+
+<body class="light">
+  
+  
+<script>
+    let localStorageValue = localStorage.getItem("pref-theme");
+    let mediaQuery = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+    switch (localStorageValue) {
+        case "dark":
+            document.documentElement.classList.add('dark');
+            document.body.classList.add('dark');
+            break;
+        case "light":
+            document.body.classList.remove('dark');
+            document.documentElement.classList.remove('dark');
+            break;
+        default:
+            if (mediaQuery) {
+                document.documentElement.classList.add('dark');
+                document.body.classList.add('dark');
+            }
+            break;
+    }
+</script>
+
+
+
+
+<script>
+    var prevScrollPos = window.pageYOffset;
+    window.addEventListener("scroll", function showHeaderOnScroll() {
+        let profileHeaderElem = document.getElementById("profileHeader");
+        let currentScrollPos = window.pageYOffset;
+        let resetHeaderStyle = false;
+        let showNavBarOnScrollUp =  true ;
+        let showNavBar = showNavBarOnScrollUp ? prevScrollPos > currentScrollPos : currentScrollPos > 0;
+        if (showNavBar) {
+            profileHeaderElem.classList.add("showHeaderOnTop");
+        } else {
+            resetHeaderStyle = true;
+        }
+        if(currentScrollPos === 0) {
+            resetHeaderStyle = true;
+        }
+        if(resetHeaderStyle) {
+            profileHeaderElem.classList.remove("showHeaderOnTop");
+        }
+        prevScrollPos = currentScrollPos;
+    });
+</script>
+
+
+
+<header id="profileHeader">
+    <nav class="pt-3 navbar navbar-expand-lg animate">
+        <div class="container-fluid mx-xs-2 mx-sm-5 mx-md-5 mx-lg-5">
+            
+            <a class="navbar-brand primary-font text-wrap" href="/">
+                
+                <img src="/chess1061Icon.png" width="30" height="30"
+                    class="d-inline-block align-top">
+                Qingyi Zhang
+                
+            </a>
+
+            
+                <div>
+                    <input id="search" autocomplete="off" class="form-control mr-sm-2 d-none d-md-block" placeholder='Ctrl &#43; k to Search...'
+                        aria-label="Search" oninput="searchOnChange(event)">
+                </div>
+            
+
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <svg aria-hidden="true" height="24" viewBox="0 0 16 16" version="1.1" width="24" data-view-component="true">
+                    <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>
+                </svg>
+            </button>
+
+            
+            <div class="collapse navbar-collapse text-wrap primary-font" id="navbarContent">
+                <ul class="navbar-nav ms-auto text-center">
+                    
+                        <li class="nav-item navbar-text d-block d-md-none">
+                            <div class="nav-link">
+                                <input id="search" autocomplete="off" class="form-control mr-sm-2" placeholder='Ctrl &#43; k to Search...' aria-label="Search" oninput="searchOnChange(event)">
+                            </div>
+                        </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#about" aria-label="about">
+                            About Me
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#experience"
+                            aria-label="experience">
+                            Experience
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#education"
+                            aria-label="education">
+                            Education
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#projects"
+                            aria-label="projects">
+                            Projects
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#achievements"
+                            aria-label="achievements">
+                            Achievements
+                        </a>
+                    </li>
+                    
+
+                    
+
+                    
+
+                    
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        
+                        <div class="text-center">
+                            <button id="theme-toggle">
+                                <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                                </svg>
+                                <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </li>
+                    
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+</header>
+<div id="content">
+<section id="single">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-12 col-md-12 col-lg-9">
+        <div class="pr-lg-4">
+          <div class="title mb-5">
+            <h1 class="text-center mb-4">Independent Game Project</h1>
+            <div class="text-center">
+              
+              Jan 10, 2026
+
+              
+              <span id="readingTime">
+                min read
+              </span>
+              
+            </div>
+          </div>
+          
+          <div class="featured-image">
+            <img class="img-fluid mx-auto d-block" src="/images/p3title.png" alt="Independent Game Project">
+          </div>
+          
+          <article class="page-content  p-2">
+          <h3 id="introduction">Introduction</h3>
+<p>I am currently developing a top-down 2D indie game in Unity. It aims to blend Pokémon-inspired turn-based combat with the tense &ldquo;loot-and-extract&rdquo; gameplay loop. Players will manage a squad to explore procedurally generated dungeons, scavenge for resources, and make critical decisions on when to execute a tactical retreat.</p>
+<h3 id="key-features">Key Features</h3>
+<ul>
+<li>Deep &amp; Customizable Progression: Build unique characters through diverse classes, abilities, Field Effects, Status Conditions  and skill trees. (A comprehensive list of currently implemented abilities, Field Effects, and Status Conditions is detailed in the Appendix.)</li>
+</ul>
+  <div align="center">
+  <img src="/images/game_1.gif" alt="Character Information Panel" />
+  </div>
+  <div style="text-align: center; ; font-weight: bold;  color: #2c3e50; font-size: 0.9em;">
+    Figure 1. Character Information Panel: Displaying the character's statistics, skill set, Ability, and an enlarged portrait artwork.
+  </div>
+<br>
+<ul>
+<li>Multi-Genre Dungeons: Explore endlessly fresh dungeons across Modern, Fantasy, and Sci-fi themes.
+<br></li>
+</ul>
+<div align="center">
+  <video controls autoplay loop muted playsinline style="max-width: 640px;width: 100%;height: auto;">
+  <source src="/images/game_2+.mp4" type="video/mp4">
+  您的浏览器不支持HTML5视频标签。
+</video>
+</div>
+  <div style="text-align: center;; font-weight: bold;   color: #2c3e50; font-size: 0.9em;">
+    Figure 2. Stylized 2D Art: A Multi-Theme Dungeon
+  </div>
+ <br>
+<ul>
+<li>Living, Interactive World: Engage with a map rich in dynamic events, puzzles, and animated interactions. Each successful expedition allows players to extract valuable loot and even rescue rare characters to join their squad.
+<br></li>
+</ul>
+<div align="center">
+  <video controls autoplay loop muted playsinline style="max-width: 640px;width: 100%;height: auto;">
+  <source src="/images/game_3.mp4" type="video/mp4">
+  您的浏览器不支持HTML5视频标签。
+</video>
+</div>
+  <div style="text-align: center;; font-weight: bold;   color: #2c3e50; font-size: 0.9em;">
+    Figure 3. Puzzle Elements During Exploration
+  </div>
+   <br>
+<ul>
+<li>This turn-based combat system, inspired by games like Pokémon, features an expanded suite of mechanics including status conditions, field effects, and character abilities.</li>
+</ul>
+<div align="center">
+  <video controls autoplay loop muted playsinline style="max-width: 640px;width: 100%;height: auto;">
+  <source src="/images/game_4.mp4" type="video/mp4">
+  您的浏览器不支持HTML5视频标签。
+</video>
+</div>
+   <div style="text-align: center;; font-weight: bold;   color: #2c3e50; font-size: 0.9em;">
+    Figure 4. Combat System Demonstration
+  </div>
+   <div style="text-align: left;; font-weight: bold;   color: #3a506b; font-size: 0.8em;">
+    (Note: The user interface is presented in Chinese as per the current development build, with certain elements such as skill and effect descriptions pending localization.)
+  </div>
+  <br>
+<h3 id="appendix">Appendix</h3>
+  <br>
+<div style="text-align: center;; font-weight: bold;   color: #2c3e50;">
+    Table 1. Abilities Reference
+  </div>
+<table>
+  <thead>
+      <tr>
+          <th>Name(CN)</th>
+          <th>Name(EN)</th>
+          <th>Description (CN)</th>
+          <th>Description (EN)</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>免疫异常状态</td>
+          <td>Immune to Status Conditions</td>
+          <td>免疫所有异常状态</td>
+          <td>Immune to all status conditions</td>
+      </tr>
+      <tr>
+          <td>免疫能力下降</td>
+          <td>Immune to Stat Reduction</td>
+          <td>免疫所有能力下降状态</td>
+          <td>Immune to all stat reduction effects</td>
+      </tr>
+      <tr>
+          <td>复原</td>
+          <td>Regenerator</td>
+          <td>每回合恢复1/8HP</td>
+          <td>Recovers 1/8 of max HP each turn</td>
+      </tr>
+      <tr>
+          <td>剧毒</td>
+          <td>Toxic</td>
+          <td>被命中时，有1/4概率令对方中毒</td>
+          <td>When hit by a move, there is a 1/4 chance to poison the attacker</td>
+      </tr>
+      <tr>
+          <td>威压</td>
+          <td>Intimidate</td>
+          <td>被命中时，有1/4概率令对方害怕</td>
+          <td>When hit by a move, there is a 1/4 chance to cause the attacker to flinch</td>
+      </tr>
+      <tr>
+          <td>带电</td>
+          <td>Static</td>
+          <td>被命中时，有1/4概率令对方麻痹</td>
+          <td>When hit by a move, there is a 1/4 chance to paralyze the attacker</td>
+      </tr>
+      <tr>
+          <td>火焰身躯</td>
+          <td>Flame Body</td>
+          <td>被命中时，有1/4概率令对方烧伤</td>
+          <td>When hit by a move, there is a 1/4 chance to burn the attacker</td>
+      </tr>
+      <tr>
+          <td>迷人</td>
+          <td>Cute Charm</td>
+          <td>如果对方是异性，被命中时，有1/4概率令对方魅惑</td>
+          <td>If the attacker is of the opposite gender, there is a 1/4 chance to inflict infatuation when hit</td>
+      </tr>
+      <tr>
+          <td>锋利</td>
+          <td>Sharpness</td>
+          <td>被命中时，有1/4概率令对方流血</td>
+          <td>When hit by a move, there is a 1/4 chance to cause the attacker to bleed</td>
+      </tr>
+      <tr>
+          <td>反弹</td>
+          <td>Counter</td>
+          <td>被近身攻击命中时，令对方损失10%血量</td>
+          <td>When hit by a close-range attack, the attacker loses 10% of their max HP</td>
+      </tr>
+      <tr>
+          <td>反射</td>
+          <td>Mirror Coat</td>
+          <td>被远程攻击命中时，令对方损失10%血</td>
+          <td>When hit by a long-range attack, the attacker loses 10% of their max HP</td>
+      </tr>
+  </tbody>
+</table>
+ <br>
+  <div style="text-align: left;; font-weight: bold;   color: #2c3e50;">
+    Table 2. Field Effects Reference(Effects are mirrored for the opposing field)
+  </div>
+<table>
+  <thead>
+      <tr>
+          <th>Name(CN)</th>
+          <th>Name(EN)</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>我方场地持续恢复_30</td>
+          <td>Allied Field: Gradual HP Recovery (30)</td>
+      </tr>
+      <tr>
+          <td>我方场地持续恢复_50</td>
+          <td>Allied Field: Gradual HP Recovery (50)</td>
+      </tr>
+      <tr>
+          <td>我方场地持续比例恢复_10</td>
+          <td>Allied Field: Gradual 10% HP Recovery per Turn</td>
+      </tr>
+      <tr>
+          <td>我方场地持续比例恢复_20</td>
+          <td>Allied Field: Gradual 20% HP Recovery per Turn</td>
+      </tr>
+      <tr>
+          <td>我方场地持续比例恢复_30</td>
+          <td>Allied Field: Gradual 30% HP Recovery per Turn</td>
+      </tr>
+      <tr>
+          <td>我方场地增伤_30</td>
+          <td>Allied Field: Damage Increase (30%)</td>
+      </tr>
+      <tr>
+          <td>我方场地增伤_50</td>
+          <td>Allied Field: Damage Increase (50%)</td>
+      </tr>
+      <tr>
+          <td>我方场地增伤_100</td>
+          <td>Allied Field: Damage Increase (100%)</td>
+      </tr>
+      <tr>
+          <td>我方场地增伤_150</td>
+          <td>Allied Field: Damage Increase (150%)</td>
+      </tr>
+      <tr>
+          <td>我方场地护盾_30</td>
+          <td>Allied Field: Shield (30)</td>
+      </tr>
+      <tr>
+          <td>我方场地护盾_50</td>
+          <td>Allied Field: Shield (50)</td>
+      </tr>
+      <tr>
+          <td>我方场地护盾_100</td>
+          <td>Allied Field: Shield (100)</td>
+      </tr>
+      <tr>
+          <td>我方场地护盾_150</td>
+          <td>Allied Field: Shield (150)</td>
+      </tr>
+      <tr>
+          <td>我方TP持续增加_15</td>
+          <td>Allied Field: Gradual TP Gain (15)</td>
+      </tr>
+      <tr>
+          <td>我方TP持续增加_10</td>
+          <td>Allied Field: Gradual TP Gain (10)</td>
+      </tr>
+      <tr>
+          <td>我方TP持续增加_5</td>
+          <td>Allied Field: Gradual TP Gain (5)</td>
+      </tr>
+  </tbody>
+</table>
+ <br>
+  <div style="text-align: center;; font-weight: bold;   color: #2c3e50;">
+   Table 3. Status Conditions Reference
+  </div>
+<table>
+  <thead>
+      <tr>
+          <th>Name(CN)</th>
+          <th>Name(EN)</th>
+          <th>Description (CN)</th>
+          <th>Description (EN)</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>溺水</td>
+          <td>Drowning</td>
+          <td>3回合每回合损失1／8体力，并且命中率降低10%。（对水系无效）</td>
+          <td>For 3 turns, loses 1/8 HP each turn and hit rate is reduced by 10%. (Ineffective against Water-type)</td>
+      </tr>
+      <tr>
+          <td>烧伤</td>
+          <td>Burn</td>
+          <td>3回合每回合损失1／8体力，并且造成的物理攻击伤害降低25%。（对火系无效）</td>
+          <td>For 3 turns, loses 1/8 HP each turn and Physical Attack damage dealt is reduced by 25%. (Ineffective against Fire-type)</td>
+      </tr>
+      <tr>
+          <td>冻伤</td>
+          <td>Frostbite</td>
+          <td>3回合每回合损失1／8体力，并且造成的特殊攻击伤害降低25%。（对冰系无效）</td>
+          <td>For 3 turns, loses 1/8 HP each turn and Special Attack damage dealt is reduced by 25%. (Ineffective against Ice-type)</td>
+      </tr>
+      <tr>
+          <td>寄生</td>
+          <td>Parasitic</td>
+          <td>每回合吸收对手当前体力的1／8，回复量不超过自己最大体力的1／8，持续5回合。（对草系无效）</td>
+          <td>For 5 turns, drains 1/8 of the target&rsquo;s current HP each turn. Healing cannot exceed 1/8 of the user&rsquo;s max HP. (Ineffective against Grass-type)</td>
+      </tr>
+      <tr>
+          <td>魅惑</td>
+          <td>Infatuation</td>
+          <td>2回合无法行动，被攻击无法闪避</td>
+          <td>Cannot act for 2 turns. Cannot evade incoming attacks. (Ineffective against same gender)</td>
+      </tr>
+      <tr>
+          <td>害怕</td>
+          <td>Flinch</td>
+          <td>2回合无法行动，被攻击无法闪避</td>
+          <td>Cannot act for 2 turns. Cannot evade incoming attacks.</td>
+      </tr>
+      <tr>
+          <td>睡眠</td>
+          <td>Sleep</td>
+          <td>2回合无法行动，被攻击无法闪避</td>
+          <td>Cannot act for 2 turns. Cannot evade incoming attacks.</td>
+      </tr>
+      <tr>
+          <td>失明</td>
+          <td>Blind</td>
+          <td>2回合命中率降低50%</td>
+          <td>Hit rate is reduced by 50% for 2 turns.</td>
+      </tr>
+      <tr>
+          <td>混乱</td>
+          <td>Confusion</td>
+          <td>3回合内有可能攻击自己</td>
+          <td>May hit itself in confusion for 3 turns.</td>
+      </tr>
+      <tr>
+          <td>流血	Bleeding</td>
+          <td>3回合内每回合失去30HP,攻击力减半</td>
+          <td>Loses 30 HP each turn, and Attack is halved for 3 turns.</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>中毒</td>
+          <td>Poison</td>
+          <td>3回合内每回合失去八分之一血量</td>
+          <td>Loses 1/8 of max HP each turn for 3 turns.</td>
+      </tr>
+      <tr>
+          <td>麻痹</td>
+          <td>Paralysis</td>
+          <td>3回合内一半概率无法行动</td>
+          <td>Has a 50% chance each turn to be unable to act for 3 turns.</td>
+      </tr>
+      <tr>
+          <td>分身</td>
+          <td>Double Team</td>
+          <td>3回合内伤害双倍，受到物理攻击无效</td>
+          <td>Deals double damage and is immune to Physical Attacks for 3 turns.</td>
+      </tr>
+      <tr>
+          <td>禁锢</td>
+          <td>Restraint</td>
+          <td>4回合无法行动</td>
+          <td>Cannot act for 4 turns.</td>
+      </tr>
+  </tbody>
+</table>
+
+          </article>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-12 col-lg-3">
+        <div id="stickySideBar" class="sticky-sidebar">
+          
+          <aside class="toc">
+              <h5>
+                Table Of Contents
+              </h5>
+              <div class="toc-content">
+                <nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#key-features">Key Features</a></li>
+        <li><a href="#appendix">Appendix</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+              </div>
+          </aside>
+          
+
+          
+          <aside class="tags">
+            <h5>Tags</h5>
+            <ul class="tags-ul list-unstyled list-inline">
+              
+              <li class="list-inline-item"><a href="https://hugo-profile.netlify.app/tags/unity3d"
+                target="_blank"
+              >Unity3D</a></li>
+              
+              <li class="list-inline-item"><a href="https://hugo-profile.netlify.app/tags/turnbased"
+                target="_blank"
+              >Turnbased</a></li>
+              
+              <li class="list-inline-item"><a href="https://hugo-profile.netlify.app/tags/top-down"
+                target="_blank"
+              >Top-down</a></li>
+              
+            </ul>
+          </aside>
+          
+
+          
+          <aside class="social">
+            <h5>Social</h5>
+            <div class="social-content">
+              <ul class="list-inline">
+                <li class="list-inline-item text-center">
+                  <a target="_blank" href="https://www.linkedin.com/feed/?shareActive=true&text=Independent%20Game%20Project%20 https%3a%2f%2fhugo-profile.netlify.app%2fprojects%2fgame%2f">
+                    <i class="fab fa-linkedin"></i>
+                  </a>
+                </li>
+                <li class="list-inline-item text-center">
+                  <a target="_blank" href='https://twitter.com/share?text=Independent%20Game%20Project&url=https%3a%2f%2fhugo-profile.netlify.app%2fprojects%2fgame%2f&hashtags=Unity3D%2cTurnbased%2cTop-down'>
+                    <i class="fab fa-twitter"></i>
+                  </a>
+                </li>
+                <li class="list-inline-item text-center">
+                  <a target="_blank" href="https://api.whatsapp.com/send?text=Independent%20Game%20Project: https%3a%2f%2fhugo-profile.netlify.app%2fprojects%2fgame%2f">
+                    <i class="fab fa-whatsapp"></i>
+                  </a>
+                </li>
+                <li class="list-inline-item text-center">
+                  <a target="_blank" href='mailto:?subject=Independent%20Game%20Project&amp;body=Check%20out%20this%20site https%3a%2f%2fhugo-profile.netlify.app%2fprojects%2fgame%2f'>
+                    <i class="fa fa-envelope"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+          
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-12 col-md-12 col-lg-9 p-4">
+        
+      </div>
+    </div>
+  </div>
+  <button class="p-2 px-3" onclick="topFunction()" id="topScroll">
+    <i class="fas fa-angle-up"></i>
+  </button>
+</section>
+
+
+<div class="progress">
+  <div id="scroll-progress-bar" class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+</div>
+<Script src="/js/scrollProgressBar.js"></script>
+
+
+<script>
+  var topScroll = document.getElementById("topScroll");
+  window.onscroll = function() {scrollFunction()};
+
+  function scrollFunction() {
+    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+      topScroll.style.display = "block";
+    } else {
+      topScroll.style.display = "none";
+    }
+  }
+
+  function topFunction() {
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
+  }
+
+  
+  let stickySideBarElem = document.getElementById("stickySideBar");
+  let stickyNavBar =  true ;
+  if(stickyNavBar) {
+    let headerElem = document.getElementById("profileHeader");
+    let headerHeight = headerElem.offsetHeight + 15;
+    stickySideBarElem.style.top = headerHeight + "px";
+  } else {
+    stickySideBarElem.style.top = "50px";
+  }
+</script>
+
+
+<script src="/js/readingTime.js"></script>
+
+
+
+  </div><footer>
+    
+ 
+
+<div class="text-center pt-2">
+    
+
+    
+
+    
+
+    
+
+    
+</div><div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-4 text-center">
+            
+                <div class="pb-2">
+                    <a href="https://hugo-profile.netlify.app/" title="Qingyi Zhang Profile">
+                        <img alt="Footer logo" src="/chess1061Icon.png"
+                            height="40px" width="40px">
+                    </a>
+                </div>
+            
+            &copy; 2026  All rights reserved
+            <div class="text-secondary">
+                Made with
+                <span class="text-danger">
+                    &#10084;
+                </span>
+                and
+                <a href="https://github.com/gurusabarish/hugo-profile" target="_blank"
+                    title="Designed and developed by gurusabarish">
+                    Hugo Profile
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+</footer><script src="/bootstrap-5/js/bootstrap.bundle.min.js"></script>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.documentElement.classList.add('dark');
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+        document.documentElement.classList.remove('dark');
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.classList.add('dark');
+        document.body.classList.add('dark');
+    }
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            document.documentElement.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            document.documentElement.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+
+</script>
+
+
+    <script src="/js/search.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+  <section id="search-content" class="py-2">
+    <div class="container" id="search-results"></div>
+  </section>
+</body>
+
+</html>

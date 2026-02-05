@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ComfyUI on Qingyi Zhang Profile</title>
+    <link>https://hugo-profile.netlify.app/tags/comfyui/</link>
+    <description>Recent content in ComfyUI on Qingyi Zhang Profile</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 04 Jan 2026 23:29:21 +0530</lastBuildDate>
+    <atom:link href="https://hugo-profile.netlify.app/tags/comfyui/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AIGC &amp; 3D Digital Content Creation</title>
+      <link>https://hugo-profile.netlify.app/projects/blender/</link>
+      <pubDate>Sun, 04 Jan 2026 23:29:21 +0530</pubDate>
+      <guid>https://hugo-profile.netlify.app/projects/blender/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;This project demonstrates a full-spectrum digital content creation pipeline that bridges precise 3D modeling with AI-enhanced 2D asset generation. By establishing 3D geometry as a foundational guide, it ensures visual consistency and structural accuracy across both virtual and AI-generated assets, applied directly in VR training simulations and independent game development.&lt;/p&gt;&#xA;&lt;h3 id=&#34;implementation&#34;&gt;Implementation&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;3D Asset Creation for VR Training &amp;amp; Visualization:&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Manually modeled low-poly 3D assets in Blender for real-time VR performance, including a detailed, interactive electroscope for an immersive training program. The model was optimized and engine-ready.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

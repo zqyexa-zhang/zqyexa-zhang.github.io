@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IMU Sensor on Qingyi Zhang Profile</title>
+    <link>https://hugo-profile.netlify.app/tags/imu-sensor/</link>
+    <description>Recent content in IMU Sensor on Qingyi Zhang Profile</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 18 Jan 2026 23:29:21 +0530</lastBuildDate>
+    <atom:link href="https://hugo-profile.netlify.app/tags/imu-sensor/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Scapular Motor Rehabilitation &amp; Assessment System</title>
+      <link>https://hugo-profile.netlify.app/projects/rehabilitation/</link>
+      <pubDate>Sun, 18 Jan 2026 23:29:21 +0530</pubDate>
+      <guid>https://hugo-profile.netlify.app/projects/rehabilitation/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;My role encompassed the development of the interactive application for this rehabilitation project. I developed an Android application in Unity that communicated with three wearable IMU sensors placed on the sternum, acromion, and humerus via Bluetooth. The core task was implementing a pipeline to capture live sensor data and calculate specific scapular movement angles (Forward Flexion, Abduction, External Rotation) on the device.&lt;/p&gt;&#xA;&lt;p&gt;I designed a complete interactive workflow within Unity: the app provided audio guidance to users while simultaneously recording and logging all corresponding sensor data streams. This project served as a practical prototype, showcasing my skills in using Unity as a platform for building functional systems that bridge software and physical hardware. A utility model patent has been filed for this system.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

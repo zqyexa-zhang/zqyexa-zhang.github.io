@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pytorch on Qingyi Zhang Profile</title>
+    <link>https://hugo-profile.netlify.app/tags/pytorch/</link>
+    <description>Recent content in Pytorch on Qingyi Zhang Profile</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 08 Jan 2026 23:29:21 +0530</lastBuildDate>
+    <atom:link href="https://hugo-profile.netlify.app/tags/pytorch/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI-Powered Breast Ultrasound Analysis System</title>
+      <link>https://hugo-profile.netlify.app/projects/ai-powered-breast-ultrasound-analysis-system/</link>
+      <pubDate>Thu, 08 Jan 2026 23:29:21 +0530</pubDate>
+      <guid>https://hugo-profile.netlify.app/projects/ai-powered-breast-ultrasound-analysis-system/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;Developed a deep learning system for automated lesion diagnosis in breast ultrasound images. Led the full-cycle AI model development, from data preprocessing and annotation to designing, training, and optimizing a novel segmentation and feature-weighting network. Achievements include a research paper publication and two registered software copyrights for the core tools.&lt;/p&gt;&#xA;&lt;h3 id=&#34;implementation--outcomes&#34;&gt;Implementation &amp;amp; Outcomes&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;AI Model:&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Proposed and implemented ISFWC, a novel dual-stage framework that first segments lesions via a dedicated network and then applies a feature-weighting mechanism to recalibrate region-specific features (e.g., mass vs. surrounding tissue), thereby significantly improving classification accuracy.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Powered Traffic Analysis</title>
+      <link>https://hugo-profile.netlify.app/projects/ai-powered-traffic-flow-analysis/</link>
+      <pubDate>Tue, 06 Jan 2026 23:29:21 +0530</pubDate>
+      <guid>https://hugo-profile.netlify.app/projects/ai-powered-traffic-flow-analysis/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;This is a Computer Vision and Machine Learning-based intelligent traffic management project. It aims to analyze highway surveillance videos to achieve real-time congestion prediction and intelligent decision-making for emergency lane activation, thereby improving road traffic efficiency.&lt;/p&gt;&#xA;&lt;h3 id=&#34;implementation&#34;&gt;Implementation&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Vehicle Detection &amp;amp; Traffic Parameter Extraction&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Developed a video analysis program centered on a YOLOv8 object detection model to automatically extract key traffic parameters, including vehicle count, lane density, speed, and emergency lane occupancy. The system processes surveillance footage in real-time, providing a quantifiable foundation for traffic state assessment.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
